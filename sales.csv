@@ -1,0 +1,9 @@
+Date,Product,Category,Region,Sales,Quantity
+2025-01-01,Rice,Groceries,North,1200,30
+2025-01-02,Wheat,Groceries,South,800,20
+2025-01-03,Oil,Groceries,East,1500,25
+2025-01-04,Sugar,Groceries,West,600,15
+2025-01-05,Rice,Groceries,North,1000,25
+2025-01-06,Shirt,Fashion,South,900,18
+2025-01-07,Mobile,Electronics,East,2500,10
+2025-01-08,Laptop,Electronics,West,4000,5
